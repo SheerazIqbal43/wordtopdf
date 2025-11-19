@@ -1,0 +1,5 @@
+{
+  "name": "DocuFlow - Intelligent Word to PDF",
+  "description": "A professional Word (.docx) to PDF converter featuring instant client-side conversion and optional Gemini AI document enhancement for polished, professional results.",
+  "requestFramePermissions": []
+}
